@@ -1,0 +1,12 @@
+.venv/
+.venv_test/
+venv/
+__pycache__/
+*.py[cod]
+data/raw/
+data/processed/
+reports/*.joblib
+.env
+.vscode/
+.DS_Store
+Thumbs.db

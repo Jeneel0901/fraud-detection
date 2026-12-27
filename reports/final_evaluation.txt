@@ -1,0 +1,10 @@
+Selected threshold: 0.99998400
+Precision: 0.8315
+Recall: 0.7789
+F1-score: 0.8043
+PR-AUC: 0.7308
+ROC-AUC: 0.9670
+
+Confusion matrix:
+[[56636    15]
+ [   21    74]]
